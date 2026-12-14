@@ -1,4 +1,3 @@
-[github.md](https://github.com/user-attachments/files/36310712/github.md)
 # codex-guide<div align="center">
 
 <img src="https://img.shields.io/badge/OpenAI-Codex_CLI-10a37f?style=for-the-badge&logo=openai&logoColor=white" alt="Codex CLI" />
